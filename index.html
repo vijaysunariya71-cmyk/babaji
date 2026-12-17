@@ -68,8 +68,17 @@
 </head>
 <body class="bg-pattern antialiased">
 
-    <!-- Floating Social Media Icons (Left Side) -->
+    <!-- Floating Social Media & Contact Icons (Left Side) -->
     <div class="fixed left-0 top-1/2 -translate-y-1/2 z-50 flex flex-col gap-3 p-2">
+        <!-- Phone Icon -->
+        <a href="tel:+917210517517" 
+           class="bg-emerald-600 text-white p-3 rounded-r-lg shadow-lg hover:scale-110 hover:brightness-110 transition-all duration-300 flex items-center justify-center group"
+           title="Call: +91 7210517517">
+            <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
+            </svg>
+        </a>
+
         <!-- Facebook Icon -->
         <a href="https://www.facebook.com/bajrangdhamofficial/" target="_blank" rel="noopener noreferrer" 
            class="bg-[#1877F2] text-white p-3 rounded-r-lg shadow-lg hover:scale-110 hover:brightness-110 transition-all duration-300 flex items-center justify-center group"
@@ -328,17 +337,10 @@
                         </div>
 
                         <div>
-                            <label for="problem" class="block text-sm font-medium text-gray-700 mb-1">मुख्य समस्या (Main Problem)</label>
-                            <select id="problem" name="problem" required
-                                class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-orange focus:border-brand-orange outline-none transition-colors bg-white appearance-none">
-                                <option value="" disabled selected>समस्या चुनें...</option>
-                                <option value="career">करियर/नौकरी (Career/Job)</option>
-                                <option value="business">व्यवसाय/धन (Business/Wealth)</option>
-                                <option value="health">रोग (Health)</option>
-                                <option value="court">कोर्ट केस/उधारी (Court Case/Debt)</option>
-                                <option value="relationship">रिलेशनशिप/मैरिज (Relationship/Marriage)</option>
-                                <option value="other">अन्य (Other)</option>
-                            </select>
+                            <label for="problem" class="block text-sm font-medium text-gray-700 mb-1">अपनी समस्या लिखें</label>
+                            <textarea id="problem" name="problem" rows="3" required
+                                class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-orange focus:border-brand-orange outline-none transition-colors"
+                                placeholder="अपनी समस्या यहाँ लिखें..."></textarea>
                         </div>
                         
                         <div class="bg-orange-50 border border-orange-200 rounded-lg p-4 flex gap-3 text-orange-800 text-sm">
@@ -353,6 +355,33 @@
                             <span>2500/- का भुगतान करें</span>
                         </button>
                     </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Contact Info Section -->
+        <section id="contact-info" class="py-8">
+            <div class="max-w-3xl mx-auto bg-white/80 backdrop-blur-sm rounded-3xl shadow-md border border-brand-darkBeige p-8 text-center">
+                <h2 class="text-2xl md:text-3xl font-bold text-gray-900 border-b-2 border-brand-orange inline-block pb-2 mb-6">
+                    संपर्क जानकारी (Contact Info)
+                </h2>
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-6 md:gap-12 text-lg">
+                    <a href="tel:+917210517517" class="flex items-center gap-3 text-gray-800 hover:text-brand-orange font-semibold transition-colors">
+                        <span class="bg-orange-100 text-brand-orange p-3 rounded-full">
+                            <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                                <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
+                            </svg>
+                        </span>
+                        <span>+91 7210517517</span>
+                    </a>
+                    <a href="mailto:bajrangbaba100@gmail.com" class="flex items-center gap-3 text-gray-800 hover:text-brand-orange font-semibold transition-colors">
+                        <span class="bg-orange-100 text-brand-orange p-3 rounded-full">
+                            <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                                <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                            </svg>
+                        </span>
+                        <span>bajrangbaba100@gmail.com</span>
+                    </a>
                 </div>
             </div>
         </section>
